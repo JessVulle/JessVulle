@@ -34,7 +34,9 @@ I'm interested in Full Stack development, test automation, and cybersecurity. I 
 
 These case studies present my professional and academic contributions, the technologies used, and the value of each solution. The repositories are private, so no source code or internal client information is included.
 
-<a id="proyecto-pos"></a><a href="#proyecto-pos"><img src="./assets/en/project-pos.svg" alt="POS + ERP test automation, supervised professional internship at Datacor Costa Rica" width="100%"></a>
+<a id="proyecto-pos"></a>
+
+<a href="#proyecto-pos"><img src="./assets/en/project-pos.svg" alt="POS + ERP test automation, supervised professional internship at Datacor Costa Rica" width="100%"></a>
 
 **My contribution**
 
@@ -63,7 +65,9 @@ These case studies present my professional and academic contributions, the techn
 
 <br>
 
-<a id="proyecto-officecore"></a><a href="#proyecto-officecore"><img src="./assets/en/project-officecore.svg" alt="OfficeCore CR, human resources and finance web platform for a real client" width="100%"></a>
+<a id="proyecto-officecore"></a>
+
+<a href="#proyecto-officecore"><img src="./assets/en/project-officecore.svg" alt="OfficeCore CR, human resources and finance web platform for a real client" width="100%"></a>
 
 **My contribution**
 
@@ -92,7 +96,9 @@ These case studies present my professional and academic contributions, the techn
 
 <br>
 
-<a id="proyecto-kode"></a><a href="#proyecto-kode"><img src="./assets/en/project-kode.svg" alt="KODE, Android academic planning app, university project" width="100%"></a>
+<a id="proyecto-kode"></a>
+
+<a href="#proyecto-kode"><img src="./assets/en/project-kode.svg" alt="KODE, Android academic planning app, university project" width="100%"></a>
 
 <div align="center">
 
@@ -131,7 +137,9 @@ These case studies present my professional and academic contributions, the techn
 
 <br>
 
-<a id="proyecto-morphos"></a><a href="#proyecto-morphos"><img src="./assets/en/project-morphos.svg" alt="MORPHOS, bilingual website and booking system for an in-home spa, in progress" width="100%"></a>
+<a id="proyecto-morphos"></a>
+
+<a href="#proyecto-morphos"><img src="./assets/en/project-morphos.svg" alt="MORPHOS, bilingual website and booking system for an in-home spa, in progress" width="100%"></a>
 
 **My contribution**
 
