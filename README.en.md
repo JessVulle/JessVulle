@@ -1,0 +1,190 @@
+<div align="center">
+
+<a href="https://github.com/JessVulle"><img src="./assets/lang-es.svg" alt="Español" height="44"></a>
+&nbsp;
+<a href="https://github.com/JessVulle/JessVulle/blob/main/README.en.md"><img src="./assets/lang-en-active.svg" alt="English" height="44"></a>
+
+<a href="#about-me"><img src="./assets/en/nav-about.svg" alt="About me" height="66"></a><a href="#tech-stack"><img src="./assets/en/nav-tech.svg" alt="Tech stack" height="66"></a><a href="#experience"><img src="./assets/en/nav-experience.svg" alt="Experience" height="66"></a><a href="#projects"><img src="./assets/en/nav-projects.svg" alt="Projects" height="66"></a><a href="#contact"><img src="./assets/en/nav-contact.svg" alt="Contact" height="66"></a>
+
+<a href="#about-me"><img src="./assets/en/hero.svg" alt="Jessica Villegas — Software development, QA and automation, cybersecurity" width="100%"></a>
+
+</div>
+
+---
+
+## About me
+
+<a href="#about-me"><img src="./assets/laptop.svg" alt="Purple pixel-art laptop with a code symbol" width="230" align="right"></a>
+
+I'm a software developer and a final-year Information Systems Engineering student at Universidad Nacional de Costa Rica. I enjoy turning ideas into useful solutions, exploring new technologies, and caring for both the user experience and the quality of the software.
+
+I'm interested in Full Stack development, test automation, and cybersecurity. I enjoy video games, anime, reading, and music; those hobbies shape the creative identity of my interactive portfolio.
+
+<br clear="right">
+
+## Tech stack
+
+<a href="#tech-stack"><img src="./assets/en/skills.svg" alt="Development: TypeScript, Python, Kotlin, C#, Next.js, React, Spring Boot, .NET 8, Tailwind CSS, PostgreSQL, Prisma, Supabase. QA and automation: Playwright, Vitest, integration testing, GitHub Actions, findings reports. Security: Nmap, Metasploit, SQLmap, OWASP Juice Shop, Wazuh, ISO 27001." width="100%"></a>
+
+## Experience
+
+<a href="#experience"><img src="./assets/en/timeline.svg" alt="2026: supervised professional internship at Datacor Costa Rica, QA and development. 2027: expected graduation in Information Systems Engineering at UNA." width="100%"></a>
+
+## Projects
+
+These case studies present my professional and academic contributions, the technologies used, and the value of each solution. The repositories are private, so no source code or internal client information is included.
+
+<a id="proyecto-pos"></a><a href="#proyecto-pos"><img src="./assets/en/project-pos.svg" alt="POS + ERP test automation, supervised professional internship at Datacor Costa Rica" width="100%"></a>
+
+**My contribution**
+
+- Defined a test plan prioritized by risk and process importance.
+- Implemented automated and end-to-end tests with controlled data.
+- Set up automatic coverage reports to review changes.
+- Documented findings, evidence, and reproduction steps.
+- Collaborated with the team through iterations and technical reviews.
+
+<details>
+<summary>More about the project</summary>
+
+**Problem.** Critical accounting and inventory rules were verified manually, which increased the risk of undetected bugs reaching production.
+
+**Solution.** A risk-based testing strategy, automated integration and end-to-end tests, and coverage reports on code changes.
+
+**Challenges.** Understanding the architecture of an enterprise system, prioritizing the most critical processes, and designing stable tests.
+
+**Outcome.** Automation makes it possible to catch regressions in critical flows before they reach production.
+
+**Additional stack.** MSW, Prisma, Turborepo, and pnpm.
+
+**Source code.** Private repository; the code and data belong to the company.
+
+</details>
+
+<br>
+
+<a id="proyecto-officecore"></a><a href="#proyecto-officecore"><img src="./assets/en/project-officecore.svg" alt="OfficeCore CR, human resources and finance web platform for a real client" width="100%"></a>
+
+**My contribution**
+
+- Developed backend services in C# and .NET 8, React interfaces, and PostgreSQL persistence.
+- Owned the end-to-end development of the recruitment and vacation modules.
+- Took part in system integration, quality testing, and technical documentation.
+- Documented the architecture and wrote user manuals.
+- Learned the stack on my own during development and worked with the team under Scrum.
+
+<details>
+<summary>More about the project</summary>
+
+**Problem.** Centralizing administrative procedures that were previously handled in a scattered way.
+
+**Solution.** A platform with recruitment, vacation, and other human resources and finance features.
+
+**Challenges.** Learning a tech stack during development, understanding business rules, integrating modules, and coordinating deliveries with the team.
+
+**Outcome.** A system designed to streamline and centralize business management procedures.
+
+**Additional stack.** Vite, Axios, Entity Framework Core, JWT, Azure DevOps, and Git.
+
+**Source code.** Private, as it is a project for a real client.
+
+</details>
+
+<br>
+
+<a id="proyecto-kode"></a><a href="#proyecto-kode"><img src="./assets/en/project-kode.svg" alt="KODE, Android academic planning app, university project" width="100%"></a>
+
+<div align="center">
+
+<a href="#proyecto-kode"><img src="./assets/kode-home.jpg" alt="KODE home screen with the day's plan" width="240"></a>
+&nbsp;&nbsp;
+<a href="#proyecto-kode"><img src="./assets/kode-planner.jpg" alt="KODE monthly planner screen" width="240"></a>
+
+<sub>Home with the day's plan · Monthly planner</sub>
+
+</div>
+
+**My contribution**
+
+- Designed the interface mockups.
+- Developed the mobile frontend of my modules.
+- Implemented backend components and the API for my modules.
+- Worked on database design and persistence.
+- Took part in implementing the system's security.
+
+<details>
+<summary>More about the project</summary>
+
+**Problem.** Academic information is scattered across schedules, chats, planners, and personal notes.
+
+**Solution.** Centralize academic planning, manage assignments and rubrics, calculate grades, organize study blocks, and add reminders and assistance with Gemini.
+
+**Architecture.** Android with Kotlin and Jetpack Compose, Spring Boot backend, PostgreSQL database on Supabase, and backend deployment with Docker and Render.
+
+**Additional stack.** Material 3, Hilt, Retrofit, WorkManager, Spring Security, JWT, and Gemini.
+
+**Teamwork.** Features split among five team members, collaborating through Git and GitHub.
+
+**Source code.** Private repository; any future release would require the corresponding authorization.
+
+</details>
+
+<br>
+
+<a id="proyecto-morphos"></a><a href="#proyecto-morphos"><img src="./assets/en/project-morphos.svg" alt="MORPHOS, bilingual website and booking system for an in-home spa, in progress" width="100%"></a>
+
+**My contribution**
+
+- Designed and developed the website and its booking system.
+- Built a responsive experience for clients in Spanish and English.
+- Built security and testing into the system from the design stage.
+- Worked on the booking integration with Google Calendar and the notification flow.
+
+<details>
+<summary>More about the project</summary>
+
+**Problem.** The business needs to receive and organize online bookings for its in-home services.
+
+**Solution.** A bilingual site with appointment management, notifications, and calendar sync.
+
+**Challenges.** Coordinating the booking flow, designing a clear experience in both languages, and building in security and testing from the start.
+
+**Goal.** Make online booking easy and reduce manual appointment management.
+
+**Additional stack.** Tailwind CSS, Google Calendar API, OAuth 2.0, Vitest, Docker, Vercel, Supabase, and Sentry.
+
+**Source code.** Private. The site is in development and has not been published yet.
+
+</details>
+
+---
+
+## Beyond code
+
+<div align="center">
+
+<a href="#beyond-code"><img src="./assets/en/interests.svg" alt="Video games, anime, reading, music, new challenges, and continuous learning" width="100%"></a>
+
+<a href="#beyond-code"><img src="./assets/avatar.gif" alt="Jessica waving with both hands" width="135"></a>
+
+</div>
+
+## Contact
+
+If you'd like to learn more about my work, collaborate, or talk about new opportunities, reach out:
+
+<div align="center">
+
+<a href="https://linkedin.com/in/jessica-villegas-897022424"><img src="./assets/btn-linkedin.svg" alt="LinkedIn: Jessica Villegas" height="56"></a>
+&nbsp;&nbsp;
+<a href="https://github.com/JessVulle"><img src="./assets/btn-github.svg" alt="GitHub: @JessVulle" height="56"></a>
+
+</div>
+
+---
+
+<div align="center">
+
+*Always learning, one line of code at a time.*
+
+</div>
