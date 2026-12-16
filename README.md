@@ -66,7 +66,7 @@ Estos casos de estudio presentan mi aporte profesional y académico, las tecnolo
 - Desarrollé servicios backend en C# y .NET 8, interfaces en React y persistencia en PostgreSQL.
 - Fui responsable del desarrollo integral de los módulos de reclutamiento y vacaciones.
 - Participé en la integración del sistema, las pruebas de calidad y la documentación técnica.
-- Documenté la arquitectura y elaboré manuales técnicos y de usuario.
+- Documenté la arquitectura y elaboré manuales de usuario.
 - Aprendí el stack de forma autónoma durante el desarrollo y colaboré con el equipo bajo Scrum.
 
 <details>
