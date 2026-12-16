@@ -1,16 +1,188 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**JessVulle/JessVulle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href="#sobre-mí"><img src="./assets/nav-about.svg" alt="Sobre mí" height="66"></a><a href="#tecnologías"><img src="./assets/nav-tech.svg" alt="Tecnologías" height="66"></a><a href="#experiencia"><img src="./assets/nav-experience.svg" alt="Experiencia" height="66"></a><a href="#proyectos"><img src="./assets/nav-projects.svg" alt="Proyectos" height="66"></a><a href="#contacto"><img src="./assets/nav-contact.svg" alt="Contacto" height="66"></a>
 
-Here are some ideas to get you started:
+<img src="./assets/hero.svg" alt="Jessica Villegas — Desarrollo de software, QA y automatización, seguridad informática" width="100%">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+## Sobre mí
+
+<img src="./assets/laptop.svg" alt="Laptop en pixel art morado con el símbolo de código" width="230" align="right">
+
+Soy desarrolladora de software y estudiante de último año de Ingeniería en Sistemas de Información en la Universidad Nacional de Costa Rica. Me gusta transformar ideas en soluciones útiles, explorar nuevas tecnologías y cuidar tanto la experiencia de usuario como la calidad del software.
+
+Me interesan el desarrollo Full Stack, la automatización de pruebas y la seguridad informática. Disfruto los videojuegos, el anime, la lectura y la música; de esas aficiones nace la identidad creativa de mi portafolio interactivo.
+
+<br clear="right">
+
+## Tecnologías
+
+<img src="./assets/skills.svg" alt="Desarrollo: TypeScript, Python, Kotlin, C#, Next.js, React, Spring Boot, .NET 8, Tailwind CSS, PostgreSQL, Prisma, Supabase. QA y automatización: Playwright, Vitest, pruebas de integración, GitHub Actions, reportes de hallazgos. Seguridad: Nmap, Metasploit, SQLmap, OWASP Juice Shop, Wazuh, ISO 27001." width="100%">
+
+## Experiencia
+
+<img src="./assets/timeline.svg" alt="2026: práctica profesional supervisada en Datacor Costa Rica, QA y desarrollo. 2027: graduación prevista de Ingeniería en Sistemas de Información en la UNA." width="100%">
+
+## Proyectos
+
+Estos casos de estudio presentan mi aporte profesional y académico, las tecnologías utilizadas y el valor de cada solución. Los repositorios son privados, por lo que no se incluye código fuente ni información interna de clientes.
+
+<img src="./assets/project-pos.svg" alt="Pruebas automatizadas POS + ERP, práctica profesional supervisada en Datacor Costa Rica" width="100%">
+
+**Mi contribución**
+
+- Definí un plan de pruebas priorizado según el riesgo y la importancia de los procesos.
+- Implementé pruebas automatizadas y de extremo a extremo con datos controlados.
+- Configuré reportes automáticos de cobertura para revisar los cambios.
+- Documenté hallazgos, evidencia y pasos de reproducción.
+- Colaboré con el equipo mediante iteraciones y revisiones técnicas.
+
+<details>
+<summary>Ver más sobre el proyecto</summary>
+
+**Problema.** Las reglas críticas de contabilidad e inventario se verificaban manualmente, lo que aumentaba el riesgo de que errores no detectados llegaran a producción.
+
+**Solución.** Implementación de una estrategia de pruebas basada en riesgo, automatización de pruebas de integración y de extremo a extremo, y reportes de cobertura en los cambios de código.
+
+**Desafíos.** Comprender la arquitectura de un sistema empresarial, priorizar los procesos más críticos y diseñar pruebas estables.
+
+**Resultado.** La automatización permite detectar regresiones en flujos críticos antes de su llegada a producción.
+
+**Stack adicional.** MSW, Prisma, Turborepo y pnpm.
+
+**Código fuente.** Repositorio privado; el código y los datos pertenecen a la empresa.
+
+</details>
+
+<br>
+
+<img src="./assets/project-officecore.svg" alt="OfficeCore CR, plataforma web de recursos humanos y finanzas para un cliente real" width="100%">
+
+**Mi contribución**
+
+- Desarrollé servicios backend en C# y .NET 8, interfaces en React y persistencia en PostgreSQL.
+- Fui responsable del desarrollo integral de los módulos de reclutamiento y vacaciones.
+- Participé en la integración del sistema, las pruebas de calidad y la documentación técnica.
+- Documenté la arquitectura y elaboré manuales técnicos y de usuario.
+- Aprendí el stack de forma autónoma durante el desarrollo y colaboré con el equipo bajo Scrum.
+
+<details>
+<summary>Ver más sobre el proyecto</summary>
+
+**Problema.** Centralizar trámites administrativos que anteriormente requerían una gestión dispersa.
+
+**Solución.** Una plataforma con funcionalidades de reclutamiento, vacaciones y otros procesos de recursos humanos y finanzas.
+
+**Desafíos.** Aprender un stack tecnológico durante el desarrollo, comprender reglas de negocio, integrar módulos y coordinar entregas con el equipo.
+
+**Resultado.** Un sistema orientado a agilizar y centralizar trámites de gestión empresarial.
+
+**Stack adicional.** Vite, Axios, Entity Framework Core, JWT, Azure DevOps y Git.
+
+**Código fuente.** Privado por tratarse de un proyecto para un cliente real.
+
+</details>
+
+<br>
+
+<img src="./assets/project-kode.svg" alt="KODE, aplicación Android de planificación académica, proyecto universitario" width="100%">
+
+<div align="center">
+
+<img src="./assets/kode-home.jpg" alt="Pantalla de inicio de KODE con el plan del día" width="240">
+&nbsp;&nbsp;
+<img src="./assets/kode-planner.jpg" alt="Pantalla del planificador mensual de KODE" width="240">
+
+<sub>Inicio con el plan del día · Planificador mensual</sub>
+
+</div>
+
+**Mi contribución**
+
+- Diseñé los mockups de las interfaces.
+- Desarrollé el frontend móvil de mis módulos.
+- Implementé componentes de backend y la API de mis módulos.
+- Trabajé en el diseño y la persistencia de la base de datos.
+- Participé en la implementación de la seguridad del sistema.
+
+<details>
+<summary>Ver más sobre el proyecto</summary>
+
+**Problema.** La información académica se encuentra repartida entre horarios, chats, agendas y notas personales.
+
+**Solución.** Centralizar la planificación académica, gestionar tareas y rúbricas, calcular calificaciones, organizar bloques de estudio e incorporar recordatorios y asistencia con Gemini.
+
+**Arquitectura.** Android con Kotlin y Jetpack Compose, backend Spring Boot, base de datos PostgreSQL en Supabase y despliegue del backend con Docker y Render.
+
+**Stack adicional.** Material 3, Hilt, Retrofit, WorkManager, Spring Security, JWT y Gemini.
+
+**Trabajo en equipo.** Distribución de funcionalidades entre cinco integrantes y colaboración mediante Git y GitHub.
+
+**Código fuente.** Repositorio privado; una eventual publicación requerirá la autorización correspondiente.
+
+</details>
+
+<br>
+
+<img src="./assets/project-morphos.svg" alt="MORPHOS, sitio web bilingüe y sistema de reservas para un spa a domicilio, en desarrollo" width="100%">
+
+**Mi contribución**
+
+- Diseñé y desarrollé el sitio web y su sistema de reservas.
+- Trabajé en una experiencia adaptable para clientes en español e inglés.
+- Incorporé la seguridad y las pruebas desde el diseño del sistema.
+- Trabajé en la integración de reservas con Google Calendar y el flujo de notificaciones.
+
+<details>
+<summary>Ver más sobre el proyecto</summary>
+
+**Problema.** El negocio necesita recibir y organizar reservas en línea para sus servicios a domicilio.
+
+**Solución.** Un sitio bilingüe con gestión de citas, notificaciones y sincronización del calendario.
+
+**Desafíos.** Coordinar el flujo de reservas, diseñar una experiencia clara en ambos idiomas e incorporar seguridad y pruebas desde el inicio.
+
+**Objetivo.** Facilitar las reservas en línea y reducir la gestión manual de citas.
+
+**Stack adicional.** Tailwind CSS, Google Calendar API, OAuth 2.0, Vitest, Docker, Vercel, Supabase y Sentry.
+
+**Código fuente.** Privado. El sitio está en desarrollo y aún no se ha publicado.
+
+</details>
+
+---
+
+## Fuera del código
+
+<div align="center">
+
+<img src="./assets/interests.svg" alt="Videojuegos, anime, lectura, música, nuevos retos y aprendizaje continuo" width="100%">
+
+<img src="./assets/avatar.gif" alt="Jessica saludando con ambas manos" width="135">
+
+</div>
+
+## Contacto
+
+Si te interesa conocer mi trabajo, colaborar o conversar sobre nuevas oportunidades, escríbeme:
+
+<div align="center">
+
+<a href="https://linkedin.com/in/jessica-villegas-897022424"><img src="./assets/btn-linkedin.svg" alt="LinkedIn: Jessica Villegas" height="56"></a>
+&nbsp;&nbsp;
+<a href="https://github.com/JessVulle"><img src="./assets/btn-github.svg" alt="GitHub: @JessVulle" height="56"></a>
+
+<!-- Agrega aquí tu correo profesional y el enlace de tu portafolio cuando estén listos. -->
+
+</div>
+
+---
+
+<div align="center">
+
+*Siempre aprendiendo, una línea de código a la vez.*
+
+</div>
