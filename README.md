@@ -30,7 +30,7 @@ Me interesan el desarrollo Full Stack, la automatización de pruebas y la seguri
 
 Estos casos de estudio presentan mi aporte profesional y académico, las tecnologías utilizadas y el valor de cada solución. Los repositorios son privados, por lo que no se incluye código fuente ni información interna de clientes.
 
-<a href="#proyectos"><img src="./assets/project-pos.svg" alt="Pruebas automatizadas POS + ERP, práctica profesional supervisada en Datacor Costa Rica" width="100%"></a>
+<a id="proyecto-pos"></a><a href="#proyecto-pos"><img src="./assets/project-pos.svg" alt="Pruebas automatizadas POS + ERP, práctica profesional supervisada en Datacor Costa Rica" width="100%"></a>
 
 **Mi contribución**
 
@@ -59,7 +59,7 @@ Estos casos de estudio presentan mi aporte profesional y académico, las tecnolo
 
 <br>
 
-<a href="#proyectos"><img src="./assets/project-officecore.svg" alt="OfficeCore CR, plataforma web de recursos humanos y finanzas para un cliente real" width="100%"></a>
+<a id="proyecto-officecore"></a><a href="#proyecto-officecore"><img src="./assets/project-officecore.svg" alt="OfficeCore CR, plataforma web de recursos humanos y finanzas para un cliente real" width="100%"></a>
 
 **Mi contribución**
 
@@ -88,13 +88,13 @@ Estos casos de estudio presentan mi aporte profesional y académico, las tecnolo
 
 <br>
 
-<a href="#proyectos"><img src="./assets/project-kode.svg" alt="KODE, aplicación Android de planificación académica, proyecto universitario" width="100%"></a>
+<a id="proyecto-kode"></a><a href="#proyecto-kode"><img src="./assets/project-kode.svg" alt="KODE, aplicación Android de planificación académica, proyecto universitario" width="100%"></a>
 
 <div align="center">
 
-<a href="#proyectos"><img src="./assets/kode-home.jpg" alt="Pantalla de inicio de KODE con el plan del día" width="240"></a>
+<a href="#proyecto-kode"><img src="./assets/kode-home.jpg" alt="Pantalla de inicio de KODE con el plan del día" width="240"></a>
 &nbsp;&nbsp;
-<a href="#proyectos"><img src="./assets/kode-planner.jpg" alt="Pantalla del planificador mensual de KODE" width="240"></a>
+<a href="#proyecto-kode"><img src="./assets/kode-planner.jpg" alt="Pantalla del planificador mensual de KODE" width="240"></a>
 
 <sub>Inicio con el plan del día · Planificador mensual</sub>
 
@@ -127,7 +127,7 @@ Estos casos de estudio presentan mi aporte profesional y académico, las tecnolo
 
 <br>
 
-<a href="#proyectos"><img src="./assets/project-morphos.svg" alt="MORPHOS, sitio web bilingüe y sistema de reservas para un spa a domicilio, en desarrollo" width="100%"></a>
+<a id="proyecto-morphos"></a><a href="#proyecto-morphos"><img src="./assets/project-morphos.svg" alt="MORPHOS, sitio web bilingüe y sistema de reservas para un spa a domicilio, en desarrollo" width="100%"></a>
 
 **Mi contribución**
 
