@@ -4,9 +4,9 @@
 &nbsp;
 <a href="https://github.com/JessVulle/JessVulle/blob/main/README.en.md"><img src="./assets/lang-en-active.svg" alt="English" height="44"></a>
 
-<a href="#about-me"><img src="./assets/en/nav-about.svg" alt="About me" height="48"></a> <a href="#tech-stack"><img src="./assets/en/nav-tech.svg" alt="Tech stack" height="48"></a> <a href="#experience"><img src="./assets/en/nav-experience.svg" alt="Experience" height="48"></a> <a href="#projects"><img src="./assets/en/nav-projects.svg" alt="Projects" height="48"></a> <a href="#contact"><img src="./assets/en/nav-contact.svg" alt="Contact" height="48"></a>
+<a href="#user-content-about-me"><img src="./assets/en/nav-about.svg" alt="About me" height="34"></a> <a href="#user-content-tech-stack"><img src="./assets/en/nav-tech.svg" alt="Tech stack" height="34"></a> <a href="#user-content-experience"><img src="./assets/en/nav-experience.svg" alt="Experience" height="34"></a> <a href="#user-content-projects"><img src="./assets/en/nav-projects.svg" alt="Projects" height="34"></a> <a href="#user-content-contact"><img src="./assets/en/nav-contact.svg" alt="Contact" height="34"></a>
 
-<a href="#about-me"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/JessVulle/JessVulle/main/assets/en/m/hero.svg"><img src="./assets/en/hero.svg" alt="Jessica Villegas — Software development, QA and automation, cybersecurity" width="100%"></picture></a>
+<a href="#user-content-about-me"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/JessVulle/JessVulle/main/assets/en/m/hero.svg"><img src="./assets/en/hero.svg" alt="Jessica Villegas — Software development, QA and automation, cybersecurity" width="100%"></picture></a>
 
 </div>
 
@@ -18,7 +18,7 @@
 
 <div align="center">
 
-<a href="#about-me"><img src="./assets/laptop.svg" alt="Purple pixel-art laptop with a code symbol" width="200"></a>
+<a href="#user-content-about-me"><img src="./assets/laptop.svg" alt="Purple pixel-art laptop with a code symbol" width="200"></a>
 
 </div>
 
@@ -28,11 +28,11 @@ I'm interested in Full Stack development, test automation, and cybersecurity. I 
 
 ## Tech stack
 
-<a href="#tech-stack"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/JessVulle/JessVulle/main/assets/en/m/skills.svg"><img src="./assets/en/skills.svg" alt="Development: TypeScript, Python, Kotlin, C#, Next.js, React, Spring Boot, .NET 8, Tailwind CSS, PostgreSQL, Prisma, Supabase. QA and automation: Playwright, Vitest, integration testing, GitHub Actions, findings reports. Security: Nmap, Metasploit, SQLmap, OWASP Juice Shop, Wazuh, ISO 27001." width="100%"></picture></a>
+<a href="#user-content-tech-stack"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/JessVulle/JessVulle/main/assets/en/m/skills.svg"><img src="./assets/en/skills.svg" alt="Development: TypeScript, Python, Kotlin, C#, Next.js, React, Spring Boot, .NET 8, Tailwind CSS, PostgreSQL, Prisma, Supabase. QA and automation: Playwright, Vitest, integration testing, GitHub Actions, findings reports. Security: Nmap, Metasploit, SQLmap, OWASP Juice Shop, Wazuh, ISO 27001." width="100%"></picture></a>
 
 ## Experience
 
-<a href="#experience"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/JessVulle/JessVulle/main/assets/en/m/timeline.svg"><img src="./assets/en/timeline.svg" alt="2026: supervised professional internship at Datacor Costa Rica, QA and development. 2027: expected graduation in Information Systems Engineering at UNA." width="100%"></picture></a>
+<a href="#user-content-experience"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/JessVulle/JessVulle/main/assets/en/m/timeline.svg"><img src="./assets/en/timeline.svg" alt="2026: supervised professional internship at Datacor Costa Rica, QA and development. 2027: expected graduation in Information Systems Engineering at UNA." width="100%"></picture></a>
 
 ## Projects
 
@@ -40,7 +40,7 @@ These case studies present my professional and academic contributions, the techn
 
 <a id="proyecto-pos"></a>
 
-<a href="#proyecto-pos"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/JessVulle/JessVulle/main/assets/en/m/project-pos-erp.svg"><img src="./assets/en/project-pos-erp.svg" alt="POS + ERP test automation, supervised professional internship at Datacor Costa Rica" width="100%"></picture></a>
+<a href="#user-content-proyecto-pos"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/JessVulle/JessVulle/main/assets/en/m/project-pos-erp.svg"><img src="./assets/en/project-pos-erp.svg" alt="POS + ERP test automation, supervised professional internship at Datacor Costa Rica" width="100%"></picture></a>
 
 **My contribution**
 
@@ -71,7 +71,7 @@ These case studies present my professional and academic contributions, the techn
 
 <a id="proyecto-officecore"></a>
 
-<a href="#proyecto-officecore"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/JessVulle/JessVulle/main/assets/en/m/project-officecore.svg"><img src="./assets/en/project-officecore.svg" alt="OfficeCore CR, human resources and finance web platform for a real client" width="100%"></picture></a>
+<a href="#user-content-proyecto-officecore"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/JessVulle/JessVulle/main/assets/en/m/project-officecore.svg"><img src="./assets/en/project-officecore.svg" alt="OfficeCore CR, human resources and finance web platform for a real client" width="100%"></picture></a>
 
 **My contribution**
 
@@ -102,13 +102,13 @@ These case studies present my professional and academic contributions, the techn
 
 <a id="proyecto-kode"></a>
 
-<a href="#proyecto-kode"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/JessVulle/JessVulle/main/assets/en/m/project-kode.svg"><img src="./assets/en/project-kode.svg" alt="KODE, Android academic planning app, university project" width="100%"></picture></a>
+<a href="#user-content-proyecto-kode"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/JessVulle/JessVulle/main/assets/en/m/project-kode.svg"><img src="./assets/en/project-kode.svg" alt="KODE, Android academic planning app, university project" width="100%"></picture></a>
 
 <div align="center">
 
-<a href="#proyecto-kode"><img src="./assets/kode-home.jpg" alt="KODE home screen with the day's plan" width="240"></a>
+<a href="#user-content-proyecto-kode"><img src="./assets/kode-home.jpg" alt="KODE home screen with the day's plan" width="240"></a>
 &nbsp;&nbsp;
-<a href="#proyecto-kode"><img src="./assets/kode-planner.jpg" alt="KODE monthly planner screen" width="240"></a>
+<a href="#user-content-proyecto-kode"><img src="./assets/kode-planner.jpg" alt="KODE monthly planner screen" width="240"></a>
 
 <sub>Home with the day's plan · Monthly planner</sub>
 
@@ -143,7 +143,7 @@ These case studies present my professional and academic contributions, the techn
 
 <a id="proyecto-morphos"></a>
 
-<a href="#proyecto-morphos"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/JessVulle/JessVulle/main/assets/en/m/project-morphos-web.svg"><img src="./assets/en/project-morphos-web.svg" alt="MORPHOS, live bilingual website and booking system for an in-home spa" width="100%"></picture></a>
+<a href="#user-content-proyecto-morphos"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/JessVulle/JessVulle/main/assets/en/m/project-morphos-web.svg"><img src="./assets/en/project-morphos-web.svg" alt="MORPHOS, live bilingual website and booking system for an in-home spa" width="100%"></picture></a>
 
 **My contribution**
 
@@ -177,9 +177,9 @@ These case studies present my professional and academic contributions, the techn
 
 <div align="center">
 
-<a href="#beyond-code"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/JessVulle/JessVulle/main/assets/en/m/interests.svg"><img src="./assets/en/interests.svg" alt="Video games, anime, reading, music, new challenges, and continuous learning" width="100%"></picture></a>
+<a href="#user-content-beyond-code"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/JessVulle/JessVulle/main/assets/en/m/interests.svg"><img src="./assets/en/interests.svg" alt="Video games, anime, reading, music, new challenges, and continuous learning" width="100%"></picture></a>
 
-<a href="#beyond-code"><img src="./assets/avatar.gif" alt="Jessica waving with both hands" width="135"></a>
+<a href="#user-content-beyond-code"><img src="./assets/avatar.gif" alt="Jessica waving with both hands" width="135"></a>
 
 </div>
 
