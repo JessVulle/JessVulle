@@ -36,7 +36,7 @@ Estos casos de estudio presentan mi aporte profesional y académico, las tecnolo
 
 <a id="proyecto-pos"></a>
 
-<a href="#proyecto-pos"><img src="./assets/project-pos.svg" alt="Pruebas automatizadas POS + ERP, práctica profesional supervisada en Datacor Costa Rica" width="100%"></a>
+<a href="#proyecto-pos"><img src="./assets/project-pos.svg?v=2" alt="Pruebas automatizadas POS + ERP, práctica profesional supervisada en Datacor Costa Rica" width="100%"></a>
 
 **Mi contribución**
 
