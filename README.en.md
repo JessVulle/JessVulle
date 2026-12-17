@@ -36,7 +36,7 @@ These case studies present my professional and academic contributions, the techn
 
 <a id="proyecto-pos"></a>
 
-<a href="#proyecto-pos"><img src="./assets/en/project-pos.svg?v=2" alt="POS + ERP test automation, supervised professional internship at Datacor Costa Rica" width="100%"></a>
+<a href="#proyecto-pos"><img src="./assets/en/project-pos-erp.svg" alt="POS + ERP test automation, supervised professional internship at Datacor Costa Rica" width="100%"></a>
 
 **My contribution**
 
