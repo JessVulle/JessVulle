@@ -139,29 +139,31 @@ These case studies present my professional and academic contributions, the techn
 
 <a id="proyecto-morphos"></a>
 
-<a href="#proyecto-morphos"><img src="./assets/en/project-morphos.svg" alt="MORPHOS, bilingual website and booking system for an in-home spa, in progress" width="100%"></a>
+<a href="#proyecto-morphos"><img src="./assets/en/project-morphos-web.svg" alt="MORPHOS, live bilingual website and booking system for an in-home spa" width="100%"></a>
 
 **My contribution**
 
-- Designed and developed the website and its booking system.
-- Built a responsive experience for clients in Spanish and English.
-- Built security and testing into the system from the design stage.
-- Worked on the booking integration with Google Calendar and the notification flow.
+- Designed and developed the website and its booking system, from the interface to the database.
+- Built a responsive experience for phone, tablet, and desktop, in Spanish and English.
+- Built security in from the design stage: two-factor authentication, encryption, rate limiting, and least-privilege database permissions.
+- Developed an admin panel to manage appointments, schedules, prices, and clients.
+- Automated email notifications with the Gmail API and OAuth 2.0.
+- Automated unit, integration, and end-to-end tests, with CI that checks quality and security before every release.
 
 <details>
 <summary>More about the project</summary>
 
-**Problem.** The business needs to receive and organize online bookings for its in-home services.
+**Problem.** The business needed to receive and organize online bookings for its in-home services.
 
-**Solution.** A bilingual site with appointment management, notifications, and calendar sync.
+**Solution.** A bilingual site where clients book and cancel on their own and receive email confirmations. It includes an admin panel to accept appointments, block time slots, and edit prices. Payments are made in person, so the site stores no payment data.
 
-**Challenges.** Coordinating the booking flow, designing a clear experience in both languages, and building in security and testing from the start.
+**Challenges.** Preventing double bookings, handling dates in Costa Rica's time zone, protecting clients' personal data, and designing a clear experience in both languages.
 
-**Goal.** Make online booking easy and reduce manual appointment management.
+**Result.** The site is live and takes online bookings. Every change goes through automated tests and security checks before reaching production.
 
-**Additional stack.** Tailwind CSS, Google Calendar API, OAuth 2.0, Vitest, Docker, Vercel, Neon, and Sentry.
+**Additional stack.** Gmail API, OAuth 2.0, Cloudflare Turnstile, Helmet, OWASP ZAP, Gitleaks, pnpm workspaces, knip, and jscpd.
 
-**Source code.** Private. The site is in development and has not been published yet.
+**Source code.** Private repository; the site belongs to a client.
 
 </details>
 

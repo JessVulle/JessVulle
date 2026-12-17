@@ -139,29 +139,31 @@ Estos casos de estudio presentan mi aporte profesional y académico, las tecnolo
 
 <a id="proyecto-morphos"></a>
 
-<a href="#proyecto-morphos"><img src="./assets/project-morphos.svg" alt="MORPHOS, sitio web bilingüe y sistema de reservas para un spa a domicilio, en desarrollo" width="100%"></a>
+<a href="#proyecto-morphos"><img src="./assets/project-morphos-web.svg" alt="MORPHOS, sitio web bilingüe y sistema de reservas para un spa a domicilio, publicado" width="100%"></a>
 
 **Mi contribución**
 
-- Diseñé y desarrollé el sitio web y su sistema de reservas.
-- Trabajé en una experiencia adaptable para clientes en español e inglés.
-- Incorporé la seguridad y las pruebas desde el diseño del sistema.
-- Trabajé en la integración de reservas con Google Calendar y el flujo de notificaciones.
+- Diseñé y desarrollé el sitio web y su sistema de reservas, de la interfaz a la base de datos.
+- Construí una experiencia adaptable a celular, tablet y computadora, en español e inglés.
+- Incorporé la seguridad desde el diseño: verificación en dos pasos, cifrado, límites de intentos y permisos mínimos en la base de datos.
+- Desarrollé un panel de administración para gestionar citas, horarios, precios y clientes.
+- Automaticé las notificaciones por correo con la API de Gmail y OAuth 2.0.
+- Automaticé pruebas unitarias, de integración y de extremo a extremo, con un CI que revisa calidad y seguridad antes de cada publicación.
 
 <details>
 <summary>Ver más sobre el proyecto</summary>
 
-**Problema.** El negocio necesita recibir y organizar reservas en línea para sus servicios a domicilio.
+**Problema.** El negocio necesitaba recibir y organizar en línea las reservas de sus servicios a domicilio.
 
-**Solución.** Un sitio bilingüe con gestión de citas, notificaciones y sincronización del calendario.
+**Solución.** Un sitio bilingüe donde el cliente reserva y cancela por su cuenta y recibe confirmaciones por correo. Incluye un panel donde la administración acepta citas, bloquea horarios y edita precios. Los pagos se hacen en persona, así que la página no guarda datos de pago.
 
-**Desafíos.** Coordinar el flujo de reservas, diseñar una experiencia clara en ambos idiomas e incorporar seguridad y pruebas desde el inicio.
+**Desafíos.** Evitar dobles reservas, manejar fechas en la zona horaria de Costa Rica, proteger los datos personales de los clientes y diseñar una experiencia clara en ambos idiomas.
 
-**Objetivo.** Facilitar las reservas en línea y reducir la gestión manual de citas.
+**Resultado.** El sitio está publicado y recibe reservas en línea. Cada cambio pasa por pruebas automáticas y revisiones de seguridad antes de llegar a producción.
 
-**Stack adicional.** Tailwind CSS, Google Calendar API, OAuth 2.0, Vitest, Docker, Vercel, Neon y Sentry.
+**Stack adicional.** Gmail API, OAuth 2.0, Cloudflare Turnstile, Helmet, OWASP ZAP, Gitleaks, pnpm workspaces, knip y jscpd.
 
-**Código fuente.** Privado. El sitio está en desarrollo y aún no se ha publicado.
+**Código fuente.** Repositorio privado; el sitio es de un cliente.
 
 </details>
 
