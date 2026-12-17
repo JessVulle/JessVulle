@@ -4,7 +4,7 @@
 &nbsp;
 <a href="https://github.com/JessVulle/JessVulle/blob/main/README.en.md"><img src="./assets/lang-en.svg" alt="English" height="44"></a>
 
-<a href="#sobre-mí"><img src="./assets/nav-about.svg" alt="Sobre mí" height="66"></a> <a href="#tecnologías"><img src="./assets/nav-tech.svg" alt="Tecnologías" height="66"></a> <a href="#experiencia"><img src="./assets/nav-experience.svg" alt="Experiencia" height="66"></a> <a href="#proyectos"><img src="./assets/nav-projects.svg" alt="Proyectos" height="66"></a> <a href="#contacto"><img src="./assets/nav-contact.svg" alt="Contacto" height="66"></a>
+<a href="#sobre-mí"><img src="./assets/nav-about.svg" alt="Sobre mí" height="48"></a> <a href="#tecnologías"><img src="./assets/nav-tech.svg" alt="Tecnologías" height="48"></a> <a href="#experiencia"><img src="./assets/nav-experience.svg" alt="Experiencia" height="48"></a> <a href="#proyectos"><img src="./assets/nav-projects.svg" alt="Proyectos" height="48"></a> <a href="#contacto"><img src="./assets/nav-contact.svg" alt="Contacto" height="48"></a>
 
 <a href="#sobre-mí"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/JessVulle/JessVulle/main/assets/m/hero.svg"><img src="./assets/hero.svg" alt="Jessica Villegas — Desarrollo de software, QA y automatización, seguridad informática" width="100%"></picture></a>
 
