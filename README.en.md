@@ -10,17 +10,21 @@
 
 </div>
 
+<div align="justify">
+
 ---
 
 ## About me
 
-<a href="#about-me"><img src="./assets/laptop.svg" alt="Purple pixel-art laptop with a code symbol" width="230" align="right"></a>
+<div align="center">
+
+<a href="#about-me"><img src="./assets/laptop.svg" alt="Purple pixel-art laptop with a code symbol" width="200"></a>
+
+</div>
 
 I'm a software developer and a final-year Information Systems Engineering student at Universidad Nacional de Costa Rica. I enjoy turning ideas into useful solutions, exploring new technologies, and caring for both the user experience and the quality of the software.
 
 I'm interested in Full Stack development, test automation, and cybersecurity. I enjoy video games, anime, reading, and music; those hobbies shape the creative identity of my interactive portfolio.
-
-<br clear="right">
 
 ## Tech stack
 
@@ -196,5 +200,7 @@ If you'd like to learn more about my work, collaborate, or talk about new opport
 <div align="center">
 
 *Always learning, one line of code at a time.*
+
+</div>
 
 </div>

@@ -10,17 +10,21 @@
 
 </div>
 
+<div align="justify">
+
 ---
 
 ## Sobre mí
 
-<a href="#sobre-mí"><img src="./assets/laptop.svg" alt="Laptop en pixel art morado con el símbolo de código" width="230" align="right"></a>
+<div align="center">
+
+<a href="#sobre-mí"><img src="./assets/laptop.svg" alt="Laptop en pixel art morado con el símbolo de código" width="200"></a>
+
+</div>
 
 Soy desarrolladora de software y estudiante de último año de Ingeniería en Sistemas de Información en la Universidad Nacional de Costa Rica. Me gusta transformar ideas en soluciones útiles, explorar nuevas tecnologías y cuidar tanto la experiencia de usuario como la calidad del software.
 
 Me interesan el desarrollo Full Stack, la automatización de pruebas y la seguridad informática. Disfruto los videojuegos, el anime, la lectura y la música; de esas aficiones nace la identidad creativa de mi portafolio interactivo.
-
-<br clear="right">
 
 ## Tecnologías
 
@@ -198,5 +202,7 @@ Si te interesa conocer mi trabajo, colaborar o conversar sobre nuevas oportunida
 <div align="center">
 
 *Siempre aprendiendo, una línea de código a la vez.*
+
+</div>
 
 </div>
