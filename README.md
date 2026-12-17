@@ -159,7 +159,7 @@ Estos casos de estudio presentan mi aporte profesional y académico, las tecnolo
 
 **Objetivo.** Facilitar las reservas en línea y reducir la gestión manual de citas.
 
-**Stack adicional.** Tailwind CSS, Google Calendar API, OAuth 2.0, Vitest, Docker, Vercel, Supabase y Sentry.
+**Stack adicional.** Tailwind CSS, Google Calendar API, OAuth 2.0, Vitest, Docker, Vercel, Neon y Sentry.
 
 **Código fuente.** Privado. El sitio está en desarrollo y aún no se ha publicado.
 

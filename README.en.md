@@ -159,7 +159,7 @@ These case studies present my professional and academic contributions, the techn
 
 **Goal.** Make online booking easy and reduce manual appointment management.
 
-**Additional stack.** Tailwind CSS, Google Calendar API, OAuth 2.0, Vitest, Docker, Vercel, Supabase, and Sentry.
+**Additional stack.** Tailwind CSS, Google Calendar API, OAuth 2.0, Vitest, Docker, Vercel, Neon, and Sentry.
 
 **Source code.** Private. The site is in development and has not been published yet.
 
